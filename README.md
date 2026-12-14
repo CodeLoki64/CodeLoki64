@@ -1,7 +1,8 @@
 # About me
 <h2 align="left">Hi 👋! My name is Farhan Anwar Wali, and I am a DSA enthusiast from India</h2>
 🔭I am currently learning ML and Agentic Systems<br>📖I am studying DSA in Java and have learnt basic CRUD Operations using FastApi<br>😶‍🌫️I am also good at SolidWorks!!<br>
-
+<br>
+<br>
 <p align="center">
   <img src="https://www.gitskins.com/api/section/hero?username=codeloki64&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F197250064%3Fv%3D4" alt="codeloki64 hero visual" />
 </p>
