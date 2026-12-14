@@ -1,38 +1,37 @@
 # About me
 <h2 align="left">Hi 👋! My name is Farhan Anwar Wali, and I am a DSA enthusiast from India</h2>
 🔭I am currently learning ML and Agentic Systems<br>📖I am studying DSA in Java and have learnt basic CRUD Operations using FastApi<br>😶‍🌫️I am also good at SolidWorks!!<br>
-## Learning log
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/hero?username=codeloki64&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F197250064%3Fv%3D4" alt="codeloki64 hero visual" />
 </p>
 
-**Farhan Anwar** · Frontend or full-stack engineer
+**Farhan Anwar** · Backend Developer and ML Learner
 
 ## Currently learning
 
-> Building useful things and learning in public.
+> Learning to build ML models and Agentic AI systems.
 
 **Learning next**
 
-- HTML
-- CSS
-- JavaScript
+- Image Processing
+- GEN AI
+- Agentic AI
 
-👥 **2** followers · **3** following
 
-## Tools I’m practicing
+## Tools I've worked with
 
-- **HTML** · 42%
-- **CSS** · 33%
-- **JavaScript** · 19%
-- **TypeScript** · 4%
-- **Java** · 1%
+- **HTML** 
+- **CSS** 
+- **JavaScript** 
+- **TypeScript** 
+- **Java** 
+
 
 ## Projects in progress
 
 <details>
-<summary><b>Portfolio</b> · HTML</summary>
+<summary><b>DravenAI</b> · HTML</summary>
 
 A selected project from this GitHub profile.<br/>
 ⭐ 1 · 🍴 0
@@ -41,7 +40,7 @@ A selected project from this GitHub profile.<br/>
 </details>
 
 <details>
-<summary><b>myfirst</b> · C</summary>
+<summary><b>NEURASYNC</b> · C</summary>
 
 this is to learn git<br/>
 ⭐ 1 · 🍴 0
@@ -49,41 +48,6 @@ this is to learn git<br/>
 [View repository](https://github.com/CodeLoki64/myfirst)
 </details>
 
-<details>
-<summary><b>workshop</b> · Python</summary>
-
-This is a workshop demo<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/CodeLoki64/workshop)
-</details>
-
-<details>
-<summary><b>Git-session</b> · open source</summary>
-
-A selected project from this GitHub profile.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/CodeLoki64/Git-session)
-</details>
-
-<details>
-<summary><b>Java</b> · Java</summary>
-
-A selected project from this GitHub profile.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/CodeLoki64/Java)
-</details>
-
-<details>
-<summary><b>LearningFastAPI</b> · Python</summary>
-
-A selected project from this GitHub profile.<br/>
-⭐ 0 · 🍴 0
-
-[View repository](https://github.com/CodeLoki64/LearningFastAPI)
-</details>
 
 ## Progress so far
 
