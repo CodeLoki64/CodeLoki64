@@ -1,60 +1,112 @@
 # About me
 <h2 align="left">Hi 👋! My name is Farhan Anwar Wali, and I am a DSA enthusiast from India</h2>
-🔭I am currently learning FastAPI<br>📖I am studying DSA in Java and am interested in AI and ML<br>😶‍🌫️I am also good at SolidWorks!!<br>
+🔭I am currently learning ML and Agentic Systems<br>📖I am studying DSA in Java and have learnt basic CRUD Operations using FastApi<br>😶‍🌫️I am also good at SolidWorks!!<br>
+## Learning log
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=CodeLoki64.CodeLoki64&"  />
-</div>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=codeloki64&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F197250064%3Fv%3D4" alt="codeloki64 hero visual" />
+</p>
 
+**Farhan Anwar** · Frontend or full-stack engineer
 
-###
+## Currently learning
 
-# 📊 GitHub Stats:
+> Building useful things and learning in public.
 
-###
+**Learning next**
 
-<div align="center">
- <div display="flex">
-    <img src="https://github-readme-stats.vercel.app/api?username=CodeLoki64&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=github_dark&locale=en&hide_border=false&custom_title=My%20Stats" height="150" alt="stats graph"  />
-   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=CodeLoki64&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=21&theme=github_dark&hide_border=false" height="150" alt="languages graph"  />
- </div>
-  <img src="https://streak-stats.demolab.com?user=CodeLoki64&locale=en&mode=daily&theme=github_dark&hide_border=false&border_radius=25" height="200" alt="streak graph"  />
-  
- 
-  <div>
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=CodeLoki64&theme=synthwave-84&area=true&hide_border=true&custom_title=My%20Contribution%20Graph&bg_color=A0F1E&line=00FF9F&color=76FF7A&title_color=FF073A&area_color=39FF14&radius=25&point=FF3131" height="300" alt="activity-graph graph"  />
-  </div>
-</div>
+- HTML
+- CSS
+- JavaScript
 
-###
+👥 **2** followers · **3** following
 
+## Tools I’m practicing
 
-###
+- **HTML** · 42%
+- **CSS** · 33%
+- **JavaScript** · 19%
+- **TypeScript** · 4%
+- **Java** · 1%
 
+## Projects in progress
 
+<details>
+<summary><b>Portfolio</b> · HTML</summary>
 
-###
+A selected project from this GitHub profile.<br/>
+⭐ 1 · 🍴 0
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-</div>
+[View repository](https://github.com/CodeLoki64/Portfolio)
+</details>
 
-###
+<details>
+<summary><b>myfirst</b> · C</summary>
 
-# 🌐Socials
-<div align="left">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-</div>
+this is to learn git<br/>
+⭐ 1 · 🍴 0
 
-###
+[View repository](https://github.com/CodeLoki64/myfirst)
+</details>
 
-# Commit Calendar
-<br clear="both">
+<details>
+<summary><b>workshop</b> · Python</summary>
 
-<img src="https://raw.githubusercontent.com/CodeLoki64/CodeLoki64/output/snake.svg" alt="Snake animation" />
+This is a workshop demo<br/>
+⭐ 0 · 🍴 0
 
-###
+[View repository](https://github.com/CodeLoki64/workshop)
+</details>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=CodeLoki64&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<details>
+<summary><b>Git-session</b> · open source</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/CodeLoki64/Git-session)
+</details>
+
+<details>
+<summary><b>Java</b> · Java</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/CodeLoki64/Java)
+</details>
+
+<details>
+<summary><b>LearningFastAPI</b> · Python</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/CodeLoki64/LearningFastAPI)
+</details>
+
+## Progress so far
+
+- **Current streak:** 0 days
+- **Longest streak:** 3 days
+- **Active days:** 6 days
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=codeloki64&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F197250064%3Fv%3D4" alt="codeloki64 stats visual" />
+</p>
+
+## Learning streak
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=codeloki64&theme=neon" alt="codeloki64 contribution activity" />
+</p>
+
+## Say hello
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=codeloki64&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F197250064%3Fv%3D4" alt="codeloki64 social visual" />
+</p>
+
+<a href="https://github.com/codeloki64">GitHub</a>
+
+<p align="center"><sub>Farhan Anwar · Learning profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
